@@ -1,0 +1,11 @@
+certs/
+.env
+.venv/
+__pycache__/
+
+*.sql.bak
+llm_ai_lab_backup.sql
+실행명령어
+
+llm_ai_lab_backup.sql
+실행명령어
